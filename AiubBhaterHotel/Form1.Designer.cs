@@ -154,6 +154,7 @@
             this.label6.Size = new System.Drawing.Size(291, 109);
             this.label6.TabIndex = 2;
             this.label6.Text = "Reset Password";
+            this.label6.Click += new System.EventHandler(this.label6_Click);
             // 
             // Form1
             // 
